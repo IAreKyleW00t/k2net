@@ -2,9 +2,9 @@ apiVersion: v2
 name: argocd
 description: Meta-chart for ArgoCD
 type: application
-version: 1.1.208
+version: 1.1.209
 
 dependencies:
   - name: argo-cd
-    version: 10.20.9
+    version: 10.20.12
     repository: https://argoproj.github.io/argo-helm
