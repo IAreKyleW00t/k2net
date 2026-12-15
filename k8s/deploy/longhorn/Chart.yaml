@@ -2,9 +2,9 @@ apiVersion: v2
 name: longhorn
 description: Meta-chart for Longhorn
 type: application
-version: 1.1.19
+version: 1.1.20
 
 dependencies:
   - name: longhorn
-    version: 1.13.0
+    version: 1.13.1
     repository: https://charts.longhorn.io
